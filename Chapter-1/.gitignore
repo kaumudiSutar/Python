@@ -1,0 +1,16 @@
+# Python virtual environments
+myenv/
+venv/
+env/
+DjangoProjects/myenv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Django files
+db.sqlite3
+.env
+
+# VS Code settings
+.vscode/
