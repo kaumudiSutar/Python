@@ -1,2 +1,2 @@
 
-created byu ritesh
+created by Ritesh
