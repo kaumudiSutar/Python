@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block title %}Home | Student Management System{% endblock %}
+{% block content %}
+<section class="welcome"><div><div class="eyebrow">Student administration made simple</div><h1>Manage your student records with ease.</h1><p>Add new students, view existing records, update information and remove records from one simple dashboard.</p><a class="btn" style="background:#fff;color:#4035c7" href="{% url 'students:create' %}">＋ Add a student</a> <a class="btn" style="background:#ffffff20;color:#fff;border:1px solid #ffffff55" href="{% url 'students:list' %}">View students →</a></div><div class="welcome-art">📚</div></section>
+<section class="stats"><div class="stat"><strong>{{ total_students }}</strong><span>Total students registered</span></div><div class="stat"><strong>4</strong><span>Core CRUD operations</span></div><div class="stat"><strong>24/7</strong><span>Records available locally</span></div></section>
+<div class="page-head"><div><div class="eyebrow">Quick actions</div><h1 style="font-size:22px">What would you like to do?</h1><p class="sub">Choose an action to manage student information.</p></div></div>
+<div class="stats" style="margin-top:0"><a class="stat" href="{% url 'students:create' %}"><strong style="font-size:21px">＋ Add student</strong><span>Create a new student record →</span></a><a class="stat" href="{% url 'students:list' %}"><strong style="font-size:21px">☷ View students</strong><span>Browse, search and manage records →</span></a><a class="stat" href="{% url 'students:list' %}"><strong style="font-size:21px">✎ Update / Delete</strong><span>Edit or remove an existing record →</span></a></div>
+{% endblock %}
